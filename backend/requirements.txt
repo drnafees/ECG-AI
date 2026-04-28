@@ -1,0 +1,9 @@
+fastapi
+uvicorn
+pandas
+numpy
+wfdb
+scipy
+neurokit2
+python-multipart
+torch
